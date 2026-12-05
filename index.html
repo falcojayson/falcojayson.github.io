@@ -7,53 +7,41 @@
   <meta name="author" content="Jayson Falco">
   <title>Jayson Falco | Systems Analyst &amp; Software Developer</title>
   <link rel="icon" href="favicon.ico">
-  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700|Montserrat:400,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <style>
-    .header .profile-image { width: 150px; height: 150px; object-fit: cover; }
-    .availability { color: #d7eee1; margin: .5rem 0 0; }
-    .header-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
-    .section .content p:last-child, .section .content ul:last-child { margin-bottom: 0; }
-    .section .content ul { padding-left: 1.3rem; }
-    .section .content li { margin-bottom: .4rem; }
-    .project-item { border-bottom: 1px solid #eee; padding: .85rem 0; }
-    .project-item:first-child { padding-top: 0; }
-    .project-item:last-child { border: 0; padding-bottom: 0; }
-    .project-item h3, .skill-group h3 { font-size: 1rem; margin-bottom: .3rem; }
-    .project-item p, .skill-group p { margin-bottom: 0; }
-    .skill-group { margin-bottom: 1rem; }
-    .skill-group:last-child { margin-bottom: 0; }
-    .experience .item:last-child { margin-bottom: 0; }
-    .info a { overflow-wrap: anywhere; }
-    @media(max-width:767px) { .header .profile-content { margin-top: 1rem; } .header-actions { margin-top: 1rem; } }
-  </style>
+  <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container clearfix">
-      <img class="profile-image img-fluid float-left rounded-circle" src="assets/images/profile.jpg" alt="Jayson Falco">
-      <div class="profile-content float-left">
-        <h1 class="name">Jayson Falco</h1>
-        <h2 class="desc">Systems Analyst &amp; Software Developer</h2>
-        <p class="availability">Roxas City, Capiz, Philippines · Open to remote part-time and project-based opportunities</p>
-      </div>
-      <div class="header-actions float-right">
-        <a class="btn btn-cta-primary" href="mailto:falcojayson@gmail.com">Contact Me</a>
-        <a class="btn btn-cta-primary" href="https://github.com/falcojayson" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <header class="header" id="top">
+    <div class="container">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#top"><span class="brand-mark">JF<span>.</span></span><span>Jayson Falco</span></a>
+        <div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></div>
+        <a class="nav-contact" href="mailto:falcojayson@gmail.com">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot"></span> Available for remote part-time &amp; project work</p>
+          <h1>Building software that makes <em>real work</em> easier.</h1>
+          <p class="hero-lead">I'm Jayson Falco, a <strong>Systems Analyst &amp; Software Developer</strong> in Roxas City, Philippines. I turn complex government workflows into practical, dependable applications.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button button-secondary" href="mailto:falcojayson@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+          <p class="hero-meta">C# / .NET <span>·</span> Windows Forms <span>·</span> MySQL <span>·</span> Systems analysis</p>
+        </div>
+        <div class="hero-visual"><div class="portrait-frame"><img src="assets/images/profile.jpg" alt="Portrait of Jayson Falco"><span class="portrait-caption">Jayson Falco <span>↗</span></span></div><div class="code-card" aria-hidden="true"><span class="code-dots">● ● ●</span><code><span>01</span> analyze(workflow);<br><span>02</span> build(solution);<br><span>03</span> improve(people);</code></div></div>
       </div>
     </div>
   </header>
   <main class="container sections-wrapper">
     <div class="row">
       <div class="primary col-lg-8 col-12">
-        <section class="about section">
+        <section class="about section" id="about">
           <div class="section-inner shadow-sm rounded">
             <h2 class="heading">Professional Summary</h2>
             <div class="content"><p>Software developer with over seven years of professional experience in database-driven business applications, systems analysis, and process automation. Experienced in developing and implementing local government information systems, from requirements gathering and database design to testing, deployment, end-user training, and ongoing support. Strong focus on C#, VB.NET, Windows Forms, MySQL, and reporting automation, with experience in web backend development and AI-assisted software engineering.</p></div>
           </div>
         </section>
-        <section class="projects section">
+        <section class="projects section" id="projects">
           <div class="section-inner shadow-sm rounded">
             <h2 class="heading">Selected Projects &amp; Implementation Experience</h2>
             <div class="content">
@@ -67,10 +55,11 @@
             </div>
           </div>
         </section>
-        <section class="experience section">
+        <section class="experience section" id="experience">
           <div class="section-inner shadow-sm rounded">
             <h2 class="heading">Professional Experience</h2>
             <div class="content">
+              <div class="item"><h3 class="title">Senior Developer · Capiz Provincial Capitol <span class="year">July 1, 2026 – Present</span></h3><p>Developing and supporting software systems for provincial government operations.</p></div>
               <div class="item">
                 <h3 class="title">Junior Programmer / Systems Development · Roxas City Government <span class="year">February 2020 – Present</span></h3>
                 <ul>
@@ -108,7 +97,7 @@
             </ul></div>
           </div>
         </aside>
-        <aside class="skills aside section">
+        <aside class="skills aside section" id="skills">
           <div class="section-inner shadow-sm rounded">
             <h2 class="heading">Technical Skills</h2>
             <div class="content">
