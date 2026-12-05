@@ -1,437 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <title>Jayson Falco</title>
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bootstrap 4 Portfolio/Resume Theme for Developers">
-    <meta name="author" content="Xiaoying Riley at 3rd Wave Media">    
-    <link rel="shortcut icon" href="favicon.ico">
-    
-    <link href='https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'> 
-    
-    <!-- FontAwesome JS -->
-    <script defer src="assets/fontawesome/js/all.js"></script>
-    
-    <!-- Global CSS -->
-    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">   
-    
-    <!-- github calendar css -->
-    <!--<link rel="stylesheet" href="assets/plugins/github-calendar/dist/github-calendar.css">-->
-    <!-- github activity css -->    
-    <!--<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/octicons/2.0.2/octicons.min.css">-->
-    <!--<link rel="stylesheet" href="assets/plugins/github-activity/github-activity-0.1.5.min.css">-->
-    
-    <!-- Theme CSS -->  
-    <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
-    
-</head> 
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jayson Falco, systems analyst and software developer in Roxas City, Philippines. C#, Windows Forms, MySQL, government information systems, and reporting automation.">
+  <meta name="author" content="Jayson Falco">
+  <title>Jayson Falco | Systems Analyst &amp; Software Developer</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700|Montserrat:400,700" rel="stylesheet">
+  <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .header .profile-image { width: 150px; height: 150px; object-fit: cover; }
+    .availability { color: #d7eee1; margin: .5rem 0 0; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .section .content p:last-child, .section .content ul:last-child { margin-bottom: 0; }
+    .section .content ul { padding-left: 1.3rem; }
+    .section .content li { margin-bottom: .4rem; }
+    .project-item { border-bottom: 1px solid #eee; padding: .85rem 0; }
+    .project-item:first-child { padding-top: 0; }
+    .project-item:last-child { border: 0; padding-bottom: 0; }
+    .project-item h3, .skill-group h3 { font-size: 1rem; margin-bottom: .3rem; }
+    .project-item p, .skill-group p { margin-bottom: 0; }
+    .skill-group { margin-bottom: 1rem; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .experience .item:last-child { margin-bottom: 0; }
+    .info a { overflow-wrap: anywhere; }
+    @media(max-width:767px) { .header .profile-content { margin-top: 1rem; } .header-actions { margin-top: 1rem; } }
+  </style>
+</head>
 <body>
-    <!-- ******HEADER****** --> 
-    <header class="header">
-        <div class="container clearfix">                       
-            <img class="profile-image img-fluid float-left rounded-circle" style="height: 150px;" src="assets/images/profile.jpg" alt="profile image" />
-            <div class="profile-content float-left">
-                <h1 class="name">Jayson Falco</h1>
-                <h2 class="desc">Programmer/Software Developer/Web Developer</h2>   
-                <ul class="social list-inline">
-                    <li class="list-inline-item"><a href="https://www.facebook.com/falco.jayson/"><i class="fab fa-facebook"></i></a></li>
-                    <!--<li class="list-inline-item"><a href="#"><i class="fab fa-twitter"></i></a></li>-->
-                    <!-- <li class="list-inline-item"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                    <li class="list-inline-item"><a href="#"><i class="fab fa-github-alt"></i></a></li>    -->
-                    <!--<li class="list-inline-item"><a href="#"><i class="fab fa-stack-overflow"></i></a></li>   
-                    <li class="list-inline-item last-item"><a href="#"><i class="fab fa-codepen"></i></a></li>    -->            
-                </ul> 
-            </div><!--//profile-->
-            <a class="btn btn-cta-primary float-right" href="#" target="_blank"><i class="fas fa-paper-plane"></i> Contact Me</a>    
-            <a class="btn btn-cta-primary float-right mx-3" href="vlog/jayson_vlogs.html" target="_blank"><i class="fas fa-video"></i> VLOGS</a>              
-        </div><!--//container-->
-    </header><!--//header-->
-    
-    <div class="container sections-wrapper">
-        <div class="row">
-            <div class="primary col-lg-8 col-12">
-                <section class="about section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">About Me</h2>
-                        <div class="content">
-                            <p>Hello, I am Jayson Falco. I am a greaduate of Bachelor of Science in Information Technology at Filamer Christian University. 
-                                Programming i really my passion. I love Technology and I always want to learn things about it. Below are the details about my skills, projects, experiences
-                                and many things. Thanks for browsing! God bless.
-                            </p>
-                            
-                        </div><!--//content-->
-                    </div><!--//section-inner-->                 
-                </section><!--//section-->
-    
-               <section class="latest section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Latest Projects</h2>
-                        <div class="content">    
-                                               
-                            <div class="item featured text-center">
-                                
-                                <div class="featured-image has-ribbon">
-                                    <a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/launch-bootstrap-4-template-for-saas-businesses/" target="_blank">
-                                    <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-featured.jpg" alt="project name" />
-                                    </a>
-                                    <div class="ribbon">
-                                        <div class="text">New</div>
-                                    </div>
-                                </div>
-                                
-                                <h3 class="title mb-3"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/launch-bootstrap-4-template-for-saas-businesses/" target="_blank">Launch - The perfect Bootstrap 4 template for SaaS products</a></h3>
-                                    
-                                <div class="desc text-left">                                    
-                                    <p>You can promote your main project here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget iaculis ante dolor non turpis. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
-                                </div><!--//desc-->         
-                                               
-                            </div><!--//item-->
-                            <hr class="divider" />
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/coderpro-bootstrap-4-startup-template-for-software-projects/" target="_blank">
-                                <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-1.png" alt="project name" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/coderpro-bootstrap-4-startup-template-for-software-projects/" target="_blank">CoderPro - Bootstrap 4 Startup Template For Software Projects</a></h3>
-                                    <p class="mb-2">You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget iaculis ante dolor non turpis.</p>
-                                    <p><a class="more-link" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/coderpro-bootstrap-4-startup-template-for-software-projects/" target="_blank"><i class="fas fa-external-link-alt"></i>Find out more</a></p>
-                                </div><!--//desc-->                          
-                            </div><!--//item-->
-                            
-
-                            <!--
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/devcard-bootstrap-4-vcard-portfolio-template-for-software-developers/" target="_blank">
-                                <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-2.png" alt="project name" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/devcard-bootstrap-4-vcard-portfolio-template-for-software-developers/" target="_blank">DevCard - Bootstrap 4 Portfolio Template for Software Developers</a></h3>
-                                    <p class="mb-2">You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget iaculis ante dolor non turpis.</p>
-                                    <p><a class="more-link" href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/devcard-bootstrap-4-vcard-portfolio-template-for-software-developers/" target="_blank"><i class="fas fa-external-link-alt"></i>Find out more</a></p>
-                                </div>                       
-                            </div>
-                            
-                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/instance-bootstrap-portfolio-theme-for-developers/" target="_blank">
-                                <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-3.png" alt="project name" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/instance-bootstrap-portfolio-theme-for-developers/" target="_blank">Instance - Bootstrap 4 Portfolio Template for Aspiring Full Stack Developers</a></h3>
-                                    <p class="mb-2">You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget iaculis ante dolor non turpis.</p>
-                                    <p><a class="more-link" href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/instance-bootstrap-portfolio-theme-for-developers/" target="_blank"><i class="fas fa-external-link-alt"></i>Find out more</a></p>
-                                </div>                       
-                            </div>
-                            
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/bootstrap-template-for-mobile-apps-nova-pro/" target="_blank">
-                                <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-4.png" alt="project name" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/bootstrap-template-for-mobile-apps-nova-pro/" target="_blank">Nova Pro - Bootstrap 4 Template for Mobile Startups</a></h3>
-                                    <p class="mb-2">You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus.</p>
-                                    <p><a class="more-link" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/bootstrap-template-for-mobile-apps-nova-pro/" target="_blank"><i class="fas fa-external-link-alt"></i>Find out more</a></p>
-                                </div>                        
-                            </div> 
-                            
-                        -->
-
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/devstudio-bootstrap-theme-for-web-development-agencies-and-developers/" target="_blank">
-                                <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-5.png" alt="project name" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/devstudio-bootstrap-theme-for-web-development-agencies-and-developers/" target="_blank">DevStudio - Bootstrap 4 Template for WebDev Agencies and Freelance Developers</a></h3>
-                                    <p class="mb-2"> You can put one of your secondary projects here. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper ultricies nisi.</p>
-                                    <p><a class="more-link" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/devstudio-bootstrap-theme-for-web-development-agencies-and-developers/" target="_blank"><i class="fas fa-external-link-alt"></i>Find out more</a></p>
-                                </div>                        
-                            </div>
-                            
-                        </div><!--//content-->  
-                    </div><!--//section-inner-->                
-                </section><!--//section-->
-                
-                <section class="projects section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Other Projects</h2>
-                        <div class="content">
-                            <div class="item">
-                                <h3 class="title"><a href="https://springvalley.tech/" target="_blank">Spring Valley Website</h3>
-                                <p class="summary">Spring Valley Tech Corp. Official Website.</p>
-                               
-                            </div><!--//item-->
-                            <div class="item">
-                                <h3 class="title"><a href="https://nexus.springvalley.tech/" target="_blank">Spring Valley- Nexus Website</h3>
-                                <p class="summary">Spring Valley Tech Corp. products - Nexus, Website. </p>
-                                
-                            </div><!--//item-->
-                            <div class="item">
-                                <h3 class="title"><a href="https://sitiouno.com.ph/" target="_blank">Sitio Uno</h3>
-                                <p class="summary">Sitio Uno Condominuims Official Website.</p>
-                            </div><!--//item-->
-                            
-                            
-                        </div><!--//content-->  
-                    </div><!--//section-inner-->                 
-                </section><!--//section-->
-                
-                <section class="experience section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Work Experience</h2>
-                        <div class="content">
-                            <div class="item">
-                                <h3 class="title">Web Developer at Spring Valley Tech Corp (2019) <span class="place"><a href="#"></a></span> <span class="year">(2019)</span></h3>
-                                <p>
-                                    Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius laoreet. Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt.
-                                </p>
-                            </div><!--//item-->
-                            <div class="item">
-                                <h3 class="title">Software Developer at Roxas City Hall <span class="place"><a href="#"></a></span> <span class="year">(2020 - Present)</span></h3>
-                                <p>
-                                    Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim. Sed fringilla mauris sit amet nibh. Donec sodales sagittis magna.
-                                </p>
-                            </div><!--//item-->
-                            
-                            
-                        </div><!--//content-->  
-                    </div><!--//section-inner-->                 
-                </section><!--//section-->
-
-                <!--
-                <section class="github section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">My GitHub</h2>
-                        <p>You can embed your GitHub contribution graph calendar using IonicaBizau's <a href="https://github.com/IonicaBizau/github-calendar" target="_blank">GitHub Calendar</a> widget. 
-                        
-                        <div id="github-graph" class="github-graph">
-
-                        </div>
-
-                        <p>You can also embed your GitHub activities using Casey Scarborough's <a href="https://github.com/caseyscarborough/github-activity" target="_blank">GitHub Activity Stream</a> widget.        
-                                              
-                        <div id="ghfeed" class="ghfeed">
-                        </div>
-                        
-                    </div>
-                </section>
-                -->
-
-            </div><!--//primary-->
-            <div class="secondary col-lg-4 col-12">
-                 <aside class="info aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading sr-only">Basic Information</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li><i class="fas fa-map-marker-alt"></i><span class="sr-only">Location:</span>Roxas City</li>
-                                <li><i class="fas fa-envelope"></i><span class="sr-only">Email:</span><a href="#">falcojayson@gmail.com</a></li>
-                            </ul>
-                        </div><!--//content-->  
-                    </div><!--//section-inner-->                 
-                </aside><!--//aside-->
-                
-                <aside class="skills aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Skills</h2>
-                        <div class="content">
-                            <p class="intro">
-                                <!-- put description here if you want-->
-                            </p>
-                            
-                            <div class="skillset">
-                               
-                                <div class="item">
-                                    <h3 class="level-title">C# &amp; .Net<span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."><!--<i class="fas fa-info-circle"></i>Expert</span>--></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="90%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-                                
-                                <div class="item">
-                                    <h3 class="level-title">HTML5 &amp; CSS3  <span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="90%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <div class="item">
-                                    <h3 class="level-title">MYSql <span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="90%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <div class="item">
-                                    <h3 class="level-title">PHP, Wordpress, Code Igniter &amp; Laravel <span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="80%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <div class="item">
-                                    <h3 class="level-title">Javascript &amp; jQuery<span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="70%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <div class="item">
-                                    <h3 class="level-title">Android Development &amp; Java<span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="60%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <div class="item">
-                                    <h3 class="level-title">Dart &amp; Flutter <span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="50%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->                                
-                                
-                                <div class="item">
-                                    <h3 class="level-title">Python &amp; Django<span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to explain more about your skill level..."></h3>
-                                    <div class="level-bar">
-                                        <div class="level-bar-inner" data-level="60%">
-                                        </div>                                      
-                                    </div><!--//level-bar-->                                 
-                                </div><!--//item-->
-
-                                <p><a class="more-link" href="#"><i class="fas fa-external-link-alt"></i>More on GitHub</a></p> 
-                            </div>              
-                        </div><!--//content-->  
-                    </div><!--//section-inner-->                 
-                </aside><!--//section-->
-                
-                <!--
-                    <aside class="testimonials aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Testimonials</h2>
-                        <div class="content">
-                            <div class="item">
-                                <blockquote class="quote">                                  
-                                    <p><i class="fas fa-quote-left"></i>James is an excellent software engineer and he is passionate about what he does. You can totally count on him to deliver your projects!</p>
-                                </blockquote>                
-                                <p class="source"><span class="name">Tim Adams</span><br /><span class="title">Curabitur commodo</span></p>                                                             
-                            </div>
-                            
-                            <p><a class="more-link" href="#"><i class="fas fa-external-link-alt"></i>More on Linkedin</a></p> 
-                            
-                        </div>
-                    </div>
-                </aside>
-                
-            -->
-
-                <aside class="education aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Education</h2>
-                        <div class="content">
-                            <div class="item">                      
-                                <h3 class="title"><i class="fas fa-graduation-cap"></i> BS Information Technology</h3>
-                                <h4 class="university">Filamer Christian University <span class="year">Graduated 2019</span></h4>
-                            </div>
-                            <div class="item">
-                                <h3 class="title"><i class="fas fa-graduation-cap"></i> BS Marine Engineering</h3>
-                                <h4 class="university">John B. Lacson Foundation Maritime University <span class="year">2008-2011</span></h4>
-                            </div>
-                        </div>
-                    </div>
-                </aside>
-                            
-
-                <aside class="languages aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Languages</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li class="item">
-                                    <span class="title"><strong>English:</strong></span>
-                                    <span class="level">Native Speaker <br class="visible-xs"/><i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> </span>
-                                </li>
-                                <li class="item">
-                                    <span class="title"><strong>Spanish:</strong></span>
-                                    <span class="level">Professional Proficiency <br class="visible-sm visible-xs"/><i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star-half"></i></span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </aside>
-                
-                <!--
-                <aside class="blog aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Latest Blog Posts</h2>
-                        <p>You can use Sascha Depold's <a href="https://github.com/sdepold/jquery-rss" target="_blank">jQuery RSS plugin</a> to pull in your blog post feeds.</p>
-                        <div id="rss-feeds" class="content">
-
-                        </div>
-                    </div>
-                </aside>
-                
-                <aside class="list music aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Favourite coding music</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li><i class="fas fa-headphones"></i> <a href="#">Etiam hendrerit urna nunc</a></li>
-                                <li><i class="fas fa-headphones"></i> <a href="#">Ut sollicitudin in mauris non auctor</a></li>
-                                <li><i class="fas fa-headphones"></i> <a href="#">Etiam hendrerit urna nunc</a></li>
-                                <li><i class="fas fa-headphones"></i> <a href="#">Duis et felis bibendum</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </aside>
-                
-                
-                <aside class="list conferences aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Conferences</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li><i class="far fa-calendar-alt"></i> <a href="#" target="_blank">FILAMER CHRISTIAN UNIVERSITY</a> (Roxas City, Capiz)</li>
-                                
-                            </ul>
-                        </div>
-                    </div>
-                </aside>
-                -->
-                
-              
-            </div><!--//secondary-->    
-        </div><!--//row-->
-    </div><!--//masonry-->
-    
-    <!-- ******FOOTER****** --> 
-    <footer class="footer">
-        <div class="container text-center">
-                <!--/* This template is free as long as you keep the attribution link below. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-                <small class="copyright">Jayson Falco <i class="fas fa-heart"></i> </small>
-        </div><!--//container-->
-    </footer><!--//footer-->
- 
-    <!-- Javascript -->          
-    <script type="text/javascript" src="assets/plugins/jquery-3.4.1.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/popper.min.js"></script> 
-    <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>    
-    <script type="text/javascript" src="assets/plugins/jquery-rss/dist/jquery.rss.min.js"></script> 
-    
-    <script type="text/javascript" src="assets/plugins/github-calendar/dist/github-calendar.min.js"></script>
-    
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/mustache.js/0.7.2/mustache.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/github-activity/github-activity-0.1.5.min.js"></script>
-    
-    <script type="text/javascript" src="assets/js/main.js"></script>
+  <header class="header">
+    <div class="container clearfix">
+      <img class="profile-image img-fluid float-left rounded-circle" src="assets/images/profile.jpg" alt="Jayson Falco">
+      <div class="profile-content float-left">
+        <h1 class="name">Jayson Falco</h1>
+        <h2 class="desc">Systems Analyst &amp; Software Developer</h2>
+        <p class="availability">Roxas City, Capiz, Philippines · Open to remote part-time and project-based opportunities</p>
+      </div>
+      <div class="header-actions float-right">
+        <a class="btn btn-cta-primary" href="mailto:falcojayson@gmail.com">Contact Me</a>
+        <a class="btn btn-cta-primary" href="https://github.com/falcojayson" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  <main class="container sections-wrapper">
+    <div class="row">
+      <div class="primary col-lg-8 col-12">
+        <section class="about section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Professional Summary</h2>
+            <div class="content"><p>Software developer with over seven years of professional experience in database-driven business applications, systems analysis, and process automation. Experienced in developing and implementing local government information systems, from requirements gathering and database design to testing, deployment, end-user training, and ongoing support. Strong focus on C#, VB.NET, Windows Forms, MySQL, and reporting automation, with experience in web backend development and AI-assisted software engineering.</p></div>
+          </div>
+        </section>
+        <section class="projects section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Selected Projects &amp; Implementation Experience</h2>
+            <div class="content">
+              <article class="project-item"><h3>Employee Profiling, Plantilla &amp; Payroll Management System</h3><p>Integrates employee records, position management, regular and supplemental payroll, salary adjustments, budget obligations, and reports. Implementation began in Q1 2025. Deployed to three pilot or participating offices, with ongoing enhancements and preparation for wider rollout.</p></article>
+              <article class="project-item"><h3>Roxas City HRMIS</h3><p>Personnel data, payroll, leave applications, employee service records, and document management.</p></article>
+              <article class="project-item"><h3>Barangay Information System</h3><p>Resident and establishment records, purok management, blotter records, QR codes, camera integration, and Excel reporting.</p></article>
+              <article class="project-item"><h3>Check Releasing System</h3><p>C# application for check monitoring, status tracking, bank records, and RDLC reports.</p></article>
+              <article class="project-item"><h3>Business Clearance System</h3><p>Windows Forms application for business records and clearance processing, with interface modernization and Excel template integration.</p></article>
+              <article class="project-item"><h3>Roxas City ID System</h3><p>Profile management and PVC ID printing for senior citizens, persons with disabilities, and solo parents, with camera and signature pad integration.</p></article>
+              <article class="project-item"><h3>Ka-estorya Application &amp; DIRECTS</h3><p>Developed hotline call-history and audio-record management functionality and contributed to the DIRECTS contact tracing system.</p></article>
+            </div>
+          </div>
+        </section>
+        <section class="experience section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Professional Experience</h2>
+            <div class="content">
+              <div class="item">
+                <h3 class="title">Junior Programmer / Systems Development · Roxas City Government <span class="year">February 2020 – Present</span></h3>
+                <ul>
+                  <li>Translate manual workflows and operational requirements into database-driven software solutions.</li>
+                  <li>Design, develop, and maintain HRMIS, employee profiling, plantilla, payroll, and administrative applications.</li>
+                  <li>Build reporting tools and automated salary recomputation, then validate results against manual calculations.</li>
+                  <li>Support pilot deployment, client-server setup, one-on-one training, troubleshooting, and enhancements based on user feedback.</li>
+                </ul>
+              </div>
+              <div class="item"><h3 class="title">Junior Developer · SpringValleyTech Corp. <span class="year">August 2019 – February 2020</span></h3><p>Worked on WordPress backend development and contributed to SHJDC, Sitio Uno Condominium, NexUs, and Spring Valley websites. Also gained experience with Django. My WordPress and Django work was during this role; I have not practiced either framework in recent years.</p></div>
+              <div class="item"><h3 class="title">Desktop Applications Developer Intern · SpringValleyTech Corp. <span class="year">June 2018 – August 2019</span></h3><p>Developed .NET desktop applications and gained exposure to Python, Django, WordPress, and Linux.</p></div>
+            </div>
+          </div>
+        </section>
+        <section class="projects section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Independent Projects &amp; Emerging Skills</h2>
+            <div class="content">
+              <article class="project-item"><h3>CarCareTracker</h3><p>Android-first .NET MAUI application for vehicle maintenance history and reminders; in development.</p></article>
+              <article class="project-item"><h3>ReverVid</h3><p>Android video audio-reverb processing application in development.</p></article>
+              <p class="mt-3">Exploring REST API integration, serial communication, and AI-assisted development workflows.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="secondary col-lg-4 col-12">
+        <aside class="info aside section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Contact</h2>
+            <div class="content"><ul class="list-unstyled">
+              <li>Roxas City, Capiz, Philippines</li>
+              <li><a href="mailto:falcojayson@gmail.com">falcojayson@gmail.com</a></li>
+              <li><a href="https://falcojayson.github.io/">falcojayson.github.io</a></li>
+              <li><a href="https://github.com/falcojayson" target="_blank" rel="noopener noreferrer">github.com/falcojayson</a></li>
+            </ul></div>
+          </div>
+        </aside>
+        <aside class="skills aside section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Technical Skills</h2>
+            <div class="content">
+              <div class="skill-group"><h3>Development</h3><p>C#, VB.NET, .NET Framework, Windows Forms, SQL, object-oriented programming</p></div>
+              <div class="skill-group"><h3>Databases</h3><p>MySQL, SQLite, relational database design, stored procedures, data validation</p></div>
+              <div class="skill-group"><h3>Reporting &amp; integration</h3><p>RDLC, EPPlus, Excel export, QR codes, camera integration</p></div>
+              <div class="skill-group"><h3>Tools &amp; deployment</h3><p>Visual Studio, VS Code, Git, GitHub, MySQL Workbench, LAN client-server deployment, Codex</p></div>
+              <div class="skill-group"><h3>Frontend development</h3><p>HTML, CSS, JavaScript/jQuery, Bootstrap, and responsive interfaces</p></div>
+              <div class="skill-group"><h3>Earlier backend experience</h3><p>PHP, WordPress, and Django; last practiced professionally several years ago</p></div>
+              <div class="skill-group"><h3>Currently developing</h3><p>.NET MAUI</p></div>
+            </div>
+          </div>
+        </aside>
+        <aside class="education aside section">
+          <div class="section-inner shadow-sm rounded">
+            <h2 class="heading">Education &amp; Recognition</h2>
+            <div class="content">
+              <div class="item"><h3 class="title">BS Information Technology</h3><h4 class="university">Filamer Christian University <span class="year">2016–2019</span></h4><p>Best Programmer Award, 2019</p></div>
+              <div class="item"><h3 class="title">Earlier studies</h3><p>BS Information Technology, ACLC College of Iloilo (2012–2014)</p><p>BS Marine Engineering, John B. Lacson Foundation Maritime University (2008–2011)</p></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><div class="container text-center"><small class="copyright">Jayson Falco · Theme by <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="noopener noreferrer">3rd Wave Media</a></small></div></footer>
 </body>
 </html>
